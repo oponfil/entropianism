@@ -22,7 +22,7 @@ body[data-md-color-scheme=slate] {
 .md-header__inner {height:74px; padding:0 26px; gap:6px}
 .brand,.sections,.actions,.locale,.github {display:flex; align-items:center}
 .brand {font-size:21px;font-weight:700;letter-spacing:-.04em;gap:9px}
-.brand img {width:42px;height:42px}
+.brand img {width:48px;height:48px;mix-blend-mode:screen}
 .sections {gap:clamp(16px,2.4vw,40px);margin-right:32px;font-size:15px;color:#cbcbd1}
 .md-header a:hover,.sections [aria-current] {color:#efb686}
 .locale {font-size:13px;font-weight:650;border:1px solid #ffffff40;border-radius:8px;padding:7px 10px;margin:0 10px}
@@ -46,9 +46,9 @@ body[data-md-color-scheme=slate] {
 }
 .horizon::before {
   content:"";position:absolute;z-index:-1;
-  width:min(78vw,1180px);height:100%;left:calc(50% + min(22vw,325px));transform:translateX(-50%);
-  background:url(../images/horizon.webp) center / 100% auto no-repeat;
-  mask-image:linear-gradient(90deg,transparent,#000 29%,#000 85%,transparent)
+  width:min(64vw,990px);height:100%;left:calc(50% + min(23vw,334px));transform:translateX(-50%);
+  background:url(../images/galaxy.webp) center / 100% auto no-repeat;
+  mask-image:linear-gradient(90deg,transparent,#000 28%,#000 90%,transparent)
 }
 .intro {padding:clamp(90px,9vw,145px) 30px}
 .eyebrow {display:flex;align-items:center;gap:12px;color:#efb686;text-transform:uppercase;letter-spacing:.16em;font:600 12px/1.5 ui-monospace,monospace}
@@ -74,18 +74,18 @@ body[data-md-color-scheme=slate] {
 .md-nav__link {line-height:1.45}
 .md-typeset a[download] {display:inline-block;border:1px solid var(--line);padding:15px;border-radius:10px;max-width:100%}
 @media(max-width:960px){
-  .horizon::before {left:79%;width:85vw}
+  .horizon::before {left:79%;width:68vw}
   .intro p {max-width:390px}
   .actions a {gap:12px;padding:0 14px}
 }
 @media(max-width:760px){
   .md-header__inner {height:62px;padding:0 10px;gap:0}
   .brand {font-size:17px;gap:4px}
-  .brand img {width:32px;height:32px}
+  .brand img {width:36px;height:36px}
   .md-header__button,.github {padding:7px}
   .locale {margin:0 4px;padding:7px;font-size:12px}
   .intro {padding: min(64vw,330px) 20px 38px;text-align:center}
-  .horizon::before {left:50%;top:-8vw;width:120vw;height:min(82vw,440px);background-size:contain;mask-image:linear-gradient(black 68%,transparent)}
+  .horizon::before {left:50%;top:0;width:100vw;height:min(66.67vw,350px);background-size:contain;mask-image:linear-gradient(black 79%,transparent)}
   .eyebrow,.actions {justify-content:center}
   .eyebrow {font-size:10px;letter-spacing:.1em}
   .eyebrow::before {display:none}

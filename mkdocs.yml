@@ -14,7 +14,7 @@ theme:
   language: en
   custom_dir: docs/overrides
   
-  logo: assets/images/hole.svg
+  logo: assets/images/favicon.png
   favicon: assets/images/favicon.png
   icon:
     repo: fontawesome/brands/github
