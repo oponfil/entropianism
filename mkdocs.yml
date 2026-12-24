@@ -78,12 +78,14 @@ plugins:
             - Главная: index.md
             - Учебник: textbook.md
             - Научные статьи: articles.md
+            - Симулятор: https://belt.entropianism.org
             - Скачать: download.ru.md
 
 nav:
   - Home: index.md
   - The Textbook: textbook.md
   - Scientific Articles: articles.md
+  - Simulator: https://belt.entropianism.org
   - Download: download.md
 
 extra:
