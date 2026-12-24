@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="521" height="397" fill="#ffe6ca">
+  <path opacity=".35" d="M28 53h1v1h-1zM124 274h1v1h-1zM502 83h1v1h-1zM438 349h1v1h-1zM187 381h1v1h-1zM328 301h1v1h-1zM243 128h1v1h-1zM47 216h1v1h-1zM137 42h1v1h-1zM293 12h1v1h-1zM431 56h1v1h-1zM513 174h1v1h-1zM366 143h1v1h-1zM293 193h1v1h-1zM66 172h1v1h-1zM194 283h1v1h-1zM305 354h1v1h-1zM63 374h1v1h-1zM475 240h1v1h-1z"/>
+  <g opacity=".6">
+    <circle cx="86" cy="92" r=".85"/>
+    <circle cx="372" cy="54" r=".75"/>
+    <circle cx="38" cy="311" r=".95"/>
+    <circle cx="412" cy="213" r=".8"/>
+    <circle cx="278" cy="262" r=".7"/>
+    <circle cx="479" cy="375" r="1"/>
+  </g>
+</svg>

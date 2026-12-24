@@ -1,0 +1,3 @@
+{% for alt in config.extra.alternate if alt.lang != config.theme.language %}
+  <a class="locale" href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" title="{{ alt.name }}" aria-label="{{ alt.name }}">{{ alt.lang | upper }}</a>
+{% endfor %}

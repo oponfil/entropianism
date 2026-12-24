@@ -1,0 +1,29 @@
+{% set ru = config.theme.language == 'ru' %}
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="{{ lang.t('header') }}">
+    <label class="md-header__button md-icon" for="__drawer" aria-label="{{ lang.t('nav') }}">
+      {% include ".icons/material/menu.svg" %}
+    </label>
+    <a class="brand" href="{{ nav.pages[0].url | url }}" data-md-component="logo">
+      {% include "partials/logo.html" %}{{ config.site_name }}
+    </a>
+    <div class="md-header__title" data-md-component="header-title">
+      <span data-md-component="header-topic"></span>
+    </div>
+    <div class="sections">
+      {% for item in nav.items[1:] %}
+        <a href="{{ item.url | url }}" {% if item.active %}aria-current="page"{% endif %}>{{ 'BELT ↗' if item.is_link else item.title }}</a>
+      {% endfor %}
+    </div>
+    <label class="md-header__button md-icon" for="__search" aria-label="{{ lang.t('search') }}">
+      {% include ".icons/material/magnify.svg" %}
+    </label>
+    {% include "partials/search.html" %}
+    {% include "partials/palette.html" %}
+    {% include "partials/javascripts/palette.html" %}
+    {% include "partials/alternate.html" %}
+    <a class="github md-icon" href="{{ config.repo_url }}" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+      {% include ".icons/fontawesome/brands/github.svg" %}
+    </a>
+  </nav>
+</header>
