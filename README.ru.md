@@ -2,7 +2,7 @@
 
 [![Сайт](https://img.shields.io/badge/Сайт-entropianism.org-orange)](https://entropianism.org)
 [![Telegram](https://img.shields.io/badge/Telegram-@entropians-blue)](https://t.me/entropians)
-[![YouTube](https://img.shields.io/badge/YouTube-@entropianism-red)](https://youtube.com/@entropianism)
+[![YouTube](https://img.shields.io/badge/YouTube-@entropianstvo-red)](https://youtube.com/@entropianstvo)
 
 **[English version](README.md)**
 
@@ -44,7 +44,7 @@
 
 - 🌐 **Сайт:** [entropianism.org](https://entropianism.org)
 - ✈️ **Telegram:** [@entropians](https://t.me/entropians)
-- 🎬 **YouTube:** [@entropianism](https://youtube.com/@entropianism)
+- 🎬 **YouTube:** [@entropianstvo](https://youtube.com/@entropianstvo)
 
 ## Как помочь проекту
 

@@ -2,9 +2,6 @@
 
 {% block extrahead %}
   {{ super() }}
-  <link rel="icon" href="{{ base_url }}/assets/images/favicon.png" type="image/png">
-  <link rel="shortcut icon" href="{{ base_url }}/assets/images/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="{{ base_url }}/assets/images/favicon.png">
   <meta property="og:title" content="{{ config.site_name }}" />
   <meta property="og:site_name" content="{{ config.site_name }}" />
   <meta property="og:description" content="{{ config.site_description }}" />
@@ -19,3 +16,28 @@
   <meta name="twitter:image" content="{{ config.site_url }}/assets/images/og-image.png" />
 {% endblock %}
 
+
+{% block hero %}
+  {% if page and page == nav.pages[0] %}
+    {% set ru = config.theme.language == 'ru' %}
+    <section class="horizon">
+      <div class="intro md-grid">
+        <div class="eyebrow">{{ 'Термодинамика и детерминизм' if ru else 'Thermodynamics and determinism' }}</div>
+        <h1>{{ config.site_name }}</h1>
+        <p>{{ 'Ускорение производства энтропии — цель всего живого и наш маяк в будущее.' if ru else 'Accelerating entropy production is the goal of all life and our beacon into the future.' }}</p>
+        <div class="actions">
+          <a href="{{ nav.pages[1].url | url }}">{{ 'Читать учебник' if ru else 'Read the textbook' }} <span>→</span></a>
+          <a href="https://belt.entropianism.org">{{ 'Пояс вечного света' if ru else 'Belt of Eternal Light' }} <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {% if page and page == nav.pages[0] %}
+    {{ page.content }}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}

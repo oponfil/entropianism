@@ -1,6 +1,11 @@
-# Welcome to Entropianism
+---
+title: Entropianism
+hide:
+  - navigation
+  - toc
+---
 
-!!! quote "Quotes by technoprophet Oleg Ponfilenok:"
+??? quote "Quotes by technoprophet Oleg Ponfilenok:"
     - *"In the beginning there was chaos. Then there was more of it."*
     - *"A future with higher uncertainty is statistically more probable."*
     - *"Accelerating entropy production is the goal of all life and our beacon into the future."*
@@ -76,8 +81,9 @@ Our techno-calendar is based on the sequential achievement of known physical lim
 ## Links
 
 - 📖 [**The Textbook**](textbook.md) — main scripture of Entropianism.
-- ✈️ [**Telegram**](https://t.me/entropians){:target="_blank"} — join our community.
+- ✈️ [**Telegram**](https://t.me/entropianism){:target="_blank"} — join our community.
 - 🎬 [**YouTube**](https://youtube.com/@entropianism){:target="_blank"} — video content.
+- [**X (@oponfil)**](https://x.com/oponfil){:target="_blank" rel="noopener"}
 - 💻 [**GitHub**](https://github.com/oponfil/entropianism){:target="_blank"} — open source.
 
 ---

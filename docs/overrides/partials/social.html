@@ -1,0 +1,8 @@
+<div class="md-social">
+  {% for social in config.extra.social if not social.language or social.language == config.theme.language %}
+    {% set link = social.ru_link if config.theme.language == 'ru' and social.ru_link else social.link %}
+    <a href="{{ link }}" target="_blank" rel="noopener" title="{{ social.name }}" aria-label="{{ social.name }}" class="md-social__link">
+      {% include ".icons/" ~ social.icon ~ ".svg" %}
+    </a>
+  {% endfor %}
+</div>
