@@ -2,6 +2,7 @@
 
 {% block extrahead %}
   {{ super() }}
+  <link rel="apple-touch-icon" href="{{ config.theme.favicon | url }}">
   <meta property="og:title" content="{{ config.site_name }}" />
   <meta property="og:site_name" content="{{ config.site_name }}" />
   <meta property="og:description" content="{{ config.site_description }}" />

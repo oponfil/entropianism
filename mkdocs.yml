@@ -15,7 +15,7 @@ theme:
   custom_dir: docs/overrides
   
   logo: assets/images/hole.svg
-  favicon: assets/images/hole.svg
+  favicon: assets/images/favicon.png
   icon:
     repo: fontawesome/brands/github
   palette:
