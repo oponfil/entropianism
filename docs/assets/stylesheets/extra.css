@@ -47,7 +47,7 @@ body[data-md-color-scheme=slate] {
 .horizon::before {
   content:"";position:absolute;z-index:-1;
   width:min(64vw,990px);height:100%;left:calc(50% + min(23vw,334px));transform:translateX(-50%);
-  background:url(../images/galaxy.webp) center / 100% auto no-repeat;
+  background:url(../images/galaxy.webp?v=2) center / 100% auto no-repeat;
   mask-image:linear-gradient(90deg,transparent,#000 28%,#000 90%,transparent)
 }
 .intro {padding:clamp(90px,9vw,145px) 30px}
